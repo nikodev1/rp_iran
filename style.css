@@ -168,36 +168,53 @@ body {
     margin: 0.3rem 0;
 }
 
-/* ============================================
-   موبایل — اندازه صفحه گوشی
-   ============================================ */
-@media (max-width: 768px) {
 
-    /* هدر */
+/* ===== تنظیمات ریسپانسیو ===== */
+
+@media only screen and (max-width: 770px) {
     .header {
-        height: 3.5rem;
-        padding: 0 0.6rem;
+        height: 5rem;
+        padding: 0 1rem;
+        flex-wrap: nowrap;
+        justify-content: flex-start;
     }
 
     .header-box {
-        margin-right: 0.6rem;
-        gap: 0.4rem;
+        width: auto;
+        flex-wrap: nowrap;
+        justify-content: center;
+        margin-right: 1.2rem;
     }
 
     .header-box__p {
-        font-size: 1.1rem;
-        margin: 0 0 0 0.6rem;
+        font-size: 1.6rem;
+        white-space: nowrap;
+        margin: 0 0 0 1rem;
+        background: linear-gradient(
+            75deg,
+            #009b0d,
+            #009b0d,
+            #009b0d,
+            #ffffff,
+            #ffffff,
+            #ff0000,
+            #ff0000,
+            #ff0000
+        );
+        background-clip: text;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
     }
 
     .header-box__a {
-        font-size: 0.7rem;
-        margin-right: 0.6rem;
+        font-size: 0.9rem;
+        margin-right: 1rem;
+        white-space: nowrap;
     }
 
-    /* بخش «چرا ما؟» — دقیقاً اندازه صفحه گوشی */
     .main-top {
-        margin-top: 1rem;
-        padding: 0 0.8rem 1.2rem 0.8rem;
+        margin-top: 2rem;
+        padding: 0 1rem 2rem;
     }
 
     .main-top__box {
@@ -205,78 +222,237 @@ body {
     }
 
     .main-top__h1 {
-        font-size: 1.5rem;
-        margin-bottom: 0.6rem;
+        font-size: 2.5rem;
+        text-align: center;
     }
 
     .main-top__p {
-        font-size: 0.75rem;
-        line-height: 1.5;
-        margin: 0.3rem 0;
+        font-size: 1.1rem;
+        text-align: center;
     }
 
     .main-top__a {
-        font-size: 0.8rem;
-        padding: 0.6rem 1rem;
-        margin-top: 1.5rem;
-        margin-bottom: 0.5rem;
+        font-size: 1rem;
+        margin-top: 2rem;
+        padding: 0.9rem 1.3rem;
     }
 
-    /* سرورها — دو تا کنار هم */
     .main-servers {
-        padding: 1.2rem 0;
+        padding: 1.5rem 0;
     }
 
     .main-servers__box {
-        flex-wrap: nowrap;
-        gap: 0.6rem;
-        padding: 0 0.8rem;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: stretch;
+        gap: 1rem;
+        padding: 0 1rem;
     }
 
     .main-servers-box1 {
-        flex: 0 0 auto;
-        width: 9.5rem;
-        min-height: 12rem;
-        padding: 0.7rem 0.4rem;
-        border: solid 1px #dab901;
-        border-radius: 0.8rem;
+        width: calc(50% - 0.5rem);
+        max-width: 25rem;
+        min-height: auto;
+        padding: 1.2rem;
+        margin: 0;
     }
 
     .servers-box__h1 {
-        font-size: 1rem;
-        margin: 0 0 0.4rem 0;
+        font-size: 2rem;
+        text-align: center;
     }
 
     .servers-box__p {
-        font-size: 0.62rem;
-        margin: 0.2rem 0;
-        line-height: 1.4;
+        font-size: 1rem;
+        text-align: center;
     }
 }
 
-/* ===== گوشی‌های خیلی کوچک (≤ 400px) ===== */
-@media (max-width: 400px) {
+@media only screen and (max-width: 576px) {
+    .header {
+        height: auto;
+        min-height: 5rem;
+        padding: 0.6rem 0.5rem;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+    }
 
-    .header-box__p { font-size: 0.95rem; margin-left: 0.4rem; }
-    .header-box__a { font-size: 0.6rem; margin-right: 0.4rem; }
+    .header-box {
+        width: auto;
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        margin-right: 0.5rem;
+    }
 
-    .main-top__h1 { font-size: 1.25rem; }
-    .main-top__p  { font-size: 0.68rem; }
-    .main-top__a  { font-size: 0.72rem; padding: 0.5rem 0.8rem; }
+    .header-box__p {
+        font-size: 1.25rem;
+        white-space: nowrap;
+        margin-left: 0.6rem;
+        background: linear-gradient(
+            75deg,
+            #009b0d,
+            #009b0d,
+            #009b0d,
+            #ffffff,
+            #ffffff,
+            #ff0000,
+            #ff0000,
+            #ff0000
+        );
+        background-clip: text;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+    .header-box__a {
+        font-size: 0.75rem;
+        margin-right: 0.55rem;
+        white-space: nowrap;
+    }
+
+    .main-top {
+        margin-top: 1.5rem;
+        padding: 0 0.7rem 1.5rem;
+    }
+
+    .main-top__h1 {
+        font-size: 1.8rem;
+        margin-bottom: 0.8rem;
+    }
+
+    .main-top__p {
+        font-size: 0.95rem;
+        margin: 0.3rem;
+        line-height: 1.8;
+    }
+
+    .main-top__a {
+        font-size: 0.9rem;
+        margin-top: 1.5rem;
+        padding: 0.8rem 1.2rem;
+    }
+
+    .main-servers {
+        padding: 1rem 0;
+    }
 
     .main-servers__box {
-        gap: 0.5rem;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.6rem;
         padding: 0 0.6rem;
     }
 
     .main-servers-box1 {
-        width: 8.5rem;
-        min-height: 11rem;
-        padding: 0.6rem 0.3rem;
-        border: solid 1px #dab901;
-        border-radius: 0.7rem;
+        width: calc(50% - 0.3rem);
+        max-width: none;
+        min-width: 0;
+        padding: 0.7rem 0.4rem;
+        border-radius: 1.2rem;
     }
 
-    .servers-box__h1 { font-size: 0.9rem; }
-    .servers-box__p  { font-size: 0.58rem; }
+    .servers-box__h1 {
+        font-size: 1.25rem;
+    }
+
+    .servers-box__p {
+        font-size: 0.8rem;
+        line-height: 1.8;
+    }
+}
+
+@media only screen and (max-width: 770px) {
+    .main-top {
+        margin-top: 4rem;
+        padding-top: 2rem;
+        padding-bottom: 3rem;
+    }
+
+    .main-top__box {
+        padding: 1.5rem 1rem;
+    }
+
+    .main-top__h1 {
+        margin-bottom: 2rem;
+    }
+
+    .main-top__p {
+        margin: 1rem 0;
+        line-height: 2;
+    }
+
+    .main-top__a {
+        margin-top: 3rem;
+        margin-bottom: 2rem;
+    }
+
+    .main-servers {
+        padding: 3rem 0;
+    }
+
+    .main-servers__box {
+        gap: 1.5rem;
+    }
+
+    .main-servers-box1 {
+        padding: 1.5rem 0.8rem;
+    }
+}
+
+@media only screen and (max-width: 576px) {
+    .main-top {
+        margin-top: 3rem;
+        padding-top: 1.5rem;
+        padding-bottom: 2.5rem;
+    }
+
+    .main-top__box {
+        padding: 1rem 0.7rem;
+    }
+
+    .main-top__h1 {
+        font-size: 1.8rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .main-top__p {
+        font-size: 0.95rem;
+        margin: 0.8rem 0;
+        line-height: 2;
+    }
+
+    .main-top__a {
+        margin-top: 2.5rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .main-servers {
+        padding: 2.5rem 0;
+    }
+
+    .main-servers__box {
+        gap: 0.8rem;
+    }
+
+    .main-servers-box1 {
+        padding: 1.2rem 0.5rem;
+    }
+}
+
+@media only screen and (max-width: 770px) {
+    .main-top__p {
+        font-size: 0.95rem;
+        white-space: nowrap;
+        margin: 0.3rem 0;
+    }
+}
+
+@media only screen and (max-width: 576px) {
+    .main-top__p {
+        font-size: 0.72rem;
+        white-space: nowrap;
+        margin: 0.25rem 0;
+    }
 }
