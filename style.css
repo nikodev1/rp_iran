@@ -1,262 +1,269 @@
-/* ========== style.css ========== */
-/* تنظیمات پایه و فونت */
-@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700&display=swap');
+@font-face {
+    font-family: 'Vazir-Medium';
+    src: url('./Vazir-Medium.ttf') format("truetype");
+}
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+@font-face {
+    font-family: 'impact';
+    src: url('./impact.ttf') format("truetype");
+}
+
+@font-face {
+    font-family: 'NPIAbgine';
+    src: url('./NPIAbgine.ttf') format("truetype");
 }
 
 body {
-    font-family: 'Vazirmatn', Tahoma, Arial, sans-serif;
-    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #6a3093 100%);
-    min-height: 100vh;
+    background: linear-gradient(95deg, #383464, #4c4969, #383464);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    margin: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* header */
+.header {
+    margin: 0;
+    background: linear-gradient(95deg, #383464, #464269, #383464);
+    border-bottom: solid 0.1rem #27215c;
+    height: 5rem;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.header-box {
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 20px;
-    color: #333;
+    margin-right: 1.2rem;
 }
 
-/* کانتینر اصلی */
-.container {
-    width: 100%;
-    max-width: 700px;
-    animation: fadeInUp 0.6s ease-out;
+.header-box__p {
+    background: linear-gradient(75deg, #009b0d , #009b0d, #009b0d, #ffffff, #ffffff, #ff0000, #ff0000, #ff0000);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 2rem;
+    font-family: "NPIAbgine";
 }
 
-@keyframes fadeInUp {
-    from {
-        opacity: 0;
-        transform: translateY(30px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
+.header-box__a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 1rem;
+    font-family: "Vazir-Medium";
+    margin-right: 2rem;
 }
 
-/* کارت فرم */
-.card {
-    background: #ffffff;
-    border-radius: 20px;
-    padding: 40px 35px;
-    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
-    border-top: 6px solid #6a3093;
-}
-
-/* عنوان */
-h1 {
-    text-align: center;
-    color: #1e3c72;
-    font-size: 28px;
-    font-weight: 700;
-    margin-bottom: 8px;
-}
-
-.subtitle {
-    text-align: center;
-    color: #777;
-    font-size: 14px;
-    margin-bottom: 30px;
-}
-
-/* ردیف‌های فرم */
-.form-row {
+/* main top */
+.main-top {
+    margin-top: 3rem;
     display: flex;
-    gap: 20px;
-    margin-bottom: 20px;
-    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    border-bottom: solid 0.2rem #27215c;
 }
 
-.form-group {
-    flex: 1;
-    min-width: 200px;
+.main-top__box {
     display: flex;
+    align-items: center;
+    justify-content: center;
     flex-direction: column;
 }
 
-.form-group.full-width {
-    flex-basis: 100%;
+.main-top__h1 {
+    color: #ffffff;
+    font-family: "Vazir-Medium";
+    font-size: 3rem;
+    margin-bottom: 1rem;
 }
 
-/* لیبل‌ها */
-label {
-    font-weight: 500;
-    font-size: 14px;
-    color: #444;
-    margin-bottom: 8px;
+.main-top__p {
+    font-family: "Vazir-Medium";
+    color: #ffffff;
+    margin: 0.4rem;
+    font-size: 1.2rem;
 }
 
-.required {
-    color: #e74c3c;
-    font-weight: 700;
+.main-top__a {
+    text-decoration: none;
+    color: #ffffff;
+    font-family: "Vazir-Medium";
+    font-size: 1rem;
+    margin-top: 2.5rem;
+    margin-bottom: 3rem;
+    background: linear-gradient(95deg, #099c4b, #099c2e, #067a23);
+    border-radius: 0.8rem;
+    padding: 1rem;
+    border-bottom: solid 0.2rem #27215c;
+    background-size: 200% 100%;
+    background-position: 0% 0;
+    transition: all 300ms ease-in-out;
 }
 
-/* فیلدهای ورودی */
-input[type="text"],
-input[type="number"],
-input[type="tel"] {
-    padding: 12px 16px;
-    border: 2px solid #e0e0e0;
-    border-radius: 10px;
-    font-family: inherit;
-    font-size: 15px;
-    color: #333;
-    background: #fafafa;
-    transition: all 0.3s ease;
-    outline: none;
-    direction: rtl;
+.main-top__a:hover {
+    background-position: 100% 0;
 }
 
-input[type="text"]:focus,
-input[type="number"]:focus,
-input[type="tel"]:focus {
-    border-color: #6a3093;
-    background: #fff;
-    box-shadow: 0 0 0 4px rgba(106, 48, 147, 0.1);
+/* servers */
+.main-servers{
+    border-bottom: solid 0.2rem #27215c;
 }
 
-input[type="text"]::placeholder,
-input[type="number"]::placeholder,
-input[type="tel"]::placeholder {
-    color: #aaa;
-    font-size: 13px;
+.main-servers__box {
+    flex-wrap: nowrap;
+    gap: 0.6rem;
+    padding: 0 1rem;            
+    margin-top: 1.2rem;
+    margin-bottom: 1.2rem;
+    box-sizing: border-box;      
 }
 
-/* حالت خطا */
-input.error {
-    border-color: #e74c3c;
-    background: #fdf0ef;
+.main-servers-box1 {
+    width: calc(50% - 0.3rem);    
+    height: auto;
+    min-height: 16rem;
+    margin: 0;
+    padding: 0.8rem 0.4rem;
+    border-width: 0.15rem;
+    border-radius: 1rem;
+    box-sizing: border-box;       
 }
 
-input.error:focus {
-    box-shadow: 0 0 0 4px rgba(231, 76, 60, 0.15);
+.servers-box__h1{
+    color: #ffffff;
+    font-family: 'Vazir-Medium';
+    font-size: 2.5rem;
 }
 
-/* گروه رادیو (جنسیت) */
-.radio-group {
-    display: flex;
-    gap: 20px;
-    padding: 10px 0;
+.servers-box__p{
+    color: #ffffff;
+    font-family: 'Vazir-Medium';
+    font-size: 1.2rem;
+    margin-top: 0.3rem;
 }
 
-.radio-label {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    font-weight: 400;
-    font-size: 15px;
-    color: #555;
-    cursor: pointer;
-    padding: 8px 18px;
-    border: 2px solid #e0e0e0;
-    border-radius: 10px;
-    background: #fafafa;
-    transition: all 0.3s ease;
-    margin-bottom: 0;
-}
 
-.radio-label:hover {
-    border-color: #6a3093;
-    background: #f3eef9;
-}
 
-.radio-label input[type="radio"] {
-    accent-color: #6a3093;
-    width: 16px;
-    height: 16px;
-    cursor: pointer;
-}
+@media (max-width: 768px) {
 
-.radio-label:has(input[type="radio"]:checked) {
-    border-color: #6a3093;
-    background: #f3eef9;
-    font-weight: 500;
-    color: #6a3093;
-}
+    html { font-size: 14px; }
 
-/* پیام خطا */
-.error-message {
-    color: #e74c3c;
-    font-size: 12px;
-    margin-top: 5px;
-    min-height: 16px;
-    font-weight: 400;
-    transition: opacity 0.2s;
-}
 
-/* دکمه ثبت */
-.submit-btn {
-    width: 100%;
-    padding: 15px;
-    background: linear-gradient(135deg, #6a3093 0%, #2a5298 100%);
-    color: #fff;
-    font-family: inherit;
-    font-size: 17px;
-    font-weight: 700;
-    border: none;
-    border-radius: 12px;
-    cursor: pointer;
-    transition: all 0.3s ease;
-    box-shadow: 0 6px 20px rgba(106, 48, 147, 0.35);
-    margin-top: 5px;
-}
-
-.submit-btn:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 10px 28px rgba(106, 48, 147, 0.45);
-    filter: brightness(1.08);
-}
-
-.submit-btn:active {
-    transform: translateY(0);
-    box-shadow: 0 4px 12px rgba(106, 48, 147, 0.3);
-}
-
-/* پیام موفقیت */
-.success-message {
-    display: none;
-    margin-top: 20px;
-    padding: 16px 20px;
-    background: #e8f8ef;
-    color: #1e8449;
-    border: 2px solid #27ae60;
-    border-radius: 12px;
-    font-size: 15px;
-    font-weight: 500;
-    text-align: center;
-    line-height: 1.8;
-    animation: fadeInUp 0.4s ease-out;
-}
-
-.success-message.show {
-    display: block;
-}
-
-/* ریسپانسیو */
-@media (max-width: 600px) {
-    .card {
-        padding: 28px 20px;
+    .header {
+        height: 3.5rem;
+        padding: 0.3rem 0.6rem;
     }
 
-    h1 {
-        font-size: 23px;
+    .header-box {
+        margin-right: 0.5rem;
+        gap: 0.5rem;
     }
 
-    .form-row {
-        flex-direction: column;
-        gap: 14px;
+    .header-box__p { font-size: 1.2rem; }
+
+    .header-box__a {
+        font-size: 0.7rem;
+        margin-right: 0.5rem;
     }
 
-    .radio-group {
-        gap: 12px;
+   
+    .main-top {
+        margin-top: 1.5rem;
+        padding: 0 0.8rem;
+        text-align: center;
     }
 
-    .radio-label {
-        flex: 1;
-        justify-content: center;
-        padding: 10px;
+    .main-top__h1 {
+        font-size: 1.5rem;
+        margin-bottom: 0.8rem;
     }
+
+    .main-top__p {
+        font-size: 0.75rem;
+        line-height: 1.5;
+    }
+
+    .main-top__a {
+        font-size: 0.8rem;
+        padding: 0.6rem 0.9rem;
+        margin-top: 1.8rem;
+        margin-bottom: 2rem;
+    }
+
+
+    .main-servers__box {
+        display: flex;
+        flex-wrap: nowrap;              
+        justify-content: center;       
+        align-items: stretch;
+        gap: 0.8rem;                    
+        padding: 0 1.2rem;              
+        margin-top: 1.2rem;
+        margin-bottom: 1.2rem;
+        box-sizing: border-box;
+    }
+
+    .main-servers-box1 {
+        width: calc(45% - 0.4rem);      
+        max-width: 11rem;               
+        height: auto;
+        min-height: 14rem;
+        margin: 0;
+        padding: 0.6rem 0.4rem;
+        border: solid 0.15rem #dab901;  
+        border-radius: 0.8rem;
+        box-sizing: border-box;
+    }
+
+    .servers-box__h1 {
+        font-size: 1.1rem;
+        text-align: center;
+        margin: 0.3rem 0;
+    }
+
+    .servers-box__p {
+        font-size: 0.7rem;
+        text-align: center;
+        margin-top: 0.2rem;
+        line-height: 1.4;
+    }
+}
+
+
+@media (max-width: 400px) {
+
+    html { font-size: 12px; }
+
+    .header-box__p { font-size: 1rem; }
+    .header-box__a { font-size: 0.6rem; }
+
+    .main-top__h1  { font-size: 1.25rem; }
+    .main-top__p   { font-size: 0.68rem; }
+    .main-top__a   { font-size: 0.72rem; }
+
+   
+    .main-servers__box {
+        gap: 0.6rem;
+        padding: 0 0.9rem;
+    }
+
+    .main-servers-box1 {
+        width: calc(45% - 0.3rem);     
+        max-width: 9.5rem;
+        min-height: 12.5rem;
+        margin: 0;
+        padding: 0.5rem 0.3rem;
+        border: solid 0.12rem #dab901;
+        border-radius: 0.7rem;
+        box-sizing: border-box;
+    }
+
+    .servers-box__h1 { font-size: 0.95rem; }
+    .servers-box__p  { font-size: 0.62rem; }
 }
